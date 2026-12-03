@@ -5,6 +5,10 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "SchoolApp",
   description: "A comprehensive school management application",
+  icons: {
+    icon: '/school-icon.png', // Path relative to the public folder
+    apple: '/school-icon.png', // For iOS devices
+  },
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
